@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Clay Mug Set",
+    "category": "Home",
+    "price": 28
+  },
+  {
+    "id": 2,
+    "name": "Stone Diffuser",
+    "category": "Wellness",
+    "price": 42
+  },
+  {
+    "id": 3,
+    "name": "Woven Basket",
+    "category": "Living",
+    "price": 36
+  },
+  {
+    "id": 4,
+    "name": "Silk Cushion",
+    "category": "Decor",
+    "price": 31
+  }
+]
